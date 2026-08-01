@@ -32,7 +32,8 @@ public class EmployerLogin extends HttpServlet{
 			ResultSet rs = ps.executeQuery();
 			if(rs.next()) {
 				System.out.println(rs.getString(1));
-				req.getRequestDispatcher("employer-dashboard.jsp").forward(req, resp);
+//				req.getRequestDispatcher("employer-dashboard.jsp").forward(req, resp);
+				resp.sendRedirect("employer-dashboard.jsp");
 			}
 			else {
 				resp.setContentType("text/html");

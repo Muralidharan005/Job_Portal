@@ -346,7 +346,7 @@ Apply to thousands of verified companies with one click.
 
 <div>
 
-<a href="#jobs">
+<a href="browse-jobs">
 
 Browse Jobs
 
@@ -395,6 +395,7 @@ Browse Jobs
 
 <p>Complete your profile</p>
 
+
 </div>
 
 </div>
@@ -404,3 +405,4 @@ Browse Jobs
 <h2>🔥 Latest Job Openings</h2>
 
 <p>Browse all jobs posted by employers.</p>
+

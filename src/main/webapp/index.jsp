@@ -495,7 +495,7 @@ Hyderabad
 
 <footer>
 
-<h2>Tarkuri</h2>
+<h2>Tarkuri</h2>	
 
 <p>Your Career Starts Here.</p>
 

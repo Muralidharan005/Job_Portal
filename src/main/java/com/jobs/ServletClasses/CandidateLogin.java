@@ -32,7 +32,9 @@ public class CandidateLogin extends HttpServlet{
 			ResultSet rs = ps.executeQuery();
 			if(rs.next()) {
 				System.out.println(rs.getString(1));
-				req.getRequestDispatcher("candidate-dashboard.jsp").forward(req, resp);
+//				req.getRequestDispatcher("candidate-dashboard.jsp").forward(req, resp);
+				resp.sendRedirect("candidate-dashboard.jsp");
+				
 			}
 			else {
 				resp.setContentType("text/html");

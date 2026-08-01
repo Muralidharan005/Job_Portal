@@ -137,7 +137,6 @@ grid-column:1;
 }
 
 </style>
-
 </head>
 
 <body>
@@ -149,7 +148,7 @@ grid-column:1;
 <p>Tarkuri Admin Portal</p>
 </div>
 
-<form action="AddJobServlet" method="post">
+<form action="add-job" method="post">
 
 <!-- Job Details -->
 
@@ -334,7 +333,7 @@ grid-column:1;
 
 <div class="field">
 <label>HR Email</label>
-<input type="email" name="email">
+<input type="email" name="hrEmail">
 </div>
 
 <div class="field">
